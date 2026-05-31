@@ -12,22 +12,32 @@
   <title>Login Administrator</title>
 
   <!-- Custom fonts for this template-->
-  <link href="<?php echo base_url('');?>admin/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+  <link href="<?php echo base_url(''); ?>admin/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
   <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
 
   <!-- Custom styles for this template-->
-  <link href="<?php echo base_url('');?>admin/css/sb-admin-2.min.css" rel="stylesheet">
+  <link href="<?php echo base_url(''); ?>admin/css/sb-admin-2.min.css" rel="stylesheet">
 
 </head>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
 
 <body class="bg-gradient-primary">
 
-  <div class="container">
+  <div class="container full-height-center">
+    <style>
+      .full-height-center {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+
 
     <!-- Outer Row -->
     <div class="row justify-content-center">
 
-      <div class="col-xl-10 col-lg-12 col-md-9">
+      <div class="col-xl-100 col-lg-12 col-md-90">
 
         <div class="card o-hidden border-0 shadow-lg my-5">
           <div class="card-body p-0">
@@ -39,16 +49,32 @@
                   <div class="text-center">
                     <h1 class="h4 text-gray-900 mb-4">Hanya Untuk Administrator Website!</h1>
                   </div>
-                    
-                    <p><?php echo $this->session->flashdata('msg');?></p>
-                    
-                  <form action="<?php echo site_url().'admin/login/auth'?>" method="post">
+                  <p><?php echo $this->session->flashdata('msg'); ?></p>
+                  <form action="<?php echo site_url() . 'admin/login/auth' ?>" method="post">
                     <div class="form-group">
                       <input type="text" name="username" class="form-control form-control-user" aria-describedby="emailHelp" placeholder="Username" autocomplete="off">
                     </div>
-                    <div class="form-group">
-                      <input type="password" name="password" class="form-control form-control-user" id="exampleInputPassword" placeholder="Password">
+                    <div class="form-group position-relative">
+                      <input type="password" name="password" class="form-control form-control-user pr-5" id="exampleInputPassword" placeholder="Password">
+                      <span class="position-absolute" onclick="togglePassword()" style="right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer;">
+                        <i class="fas fa-eye" id="eyeIcon"></i>
+                      </span>
                     </div>
+                    <script>
+                      function togglePassword() {
+                        const passwordInput = document.getElementById("exampleInputPassword");
+                        const eyeIcon = document.getElementById("eyeIcon");
+                        if (passwordInput.type === "password") {
+                          passwordInput.type = "text";
+                          eyeIcon.classList.remove("fa-eye");
+                          eyeIcon.classList.add("fa-eye-slash");
+                        } else {
+                          passwordInput.type = "password";
+                          eyeIcon.classList.remove("fa-eye-slash");
+                          eyeIcon.classList.add("fa-eye");
+                        }
+                      }
+                    </script>
                     <div class="form-group">
                       <div class="custom-control custom-checkbox small">
                         <input type="checkbox" class="custom-control-input" id="customCheck">
@@ -57,41 +83,26 @@
                     </div>
                     <button type="submit" class="btn btn-primary btn-block btn-flat">Login</button>
                     <hr>
-                    <a href="#" class="btn btn-google btn-user btn-block">
-                      <i class="fab fa-google fa-fw"></i> Login with Google
-                    </a>
-                    <a href="#" class="btn btn-facebook btn-user btn-block">
-                      <i class="fab fa-facebook-f fa-fw"></i> Login with Facebook
-                    </a>
                   </form>
                   <hr>
-                  <div class="text-center">
-                    <a class="small" href="#">Forgot Password?</a>
-                  </div>
-                  <div class="text-center">
-                    <a class="small" href="#">Create an Account!</a>
-                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-
       </div>
-
     </div>
-
   </div>
 
   <!-- Bootstrap core JavaScript-->
-  <script src="<?php echo base_url('');?>admin/vendor/jquery/jquery.min.js"></script>
-  <script src="<?php echo base_url('');?>admin/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="<?php echo base_url(''); ?>admin/vendor/jquery/jquery.min.js"></script>
+  <script src="<?php echo base_url(''); ?>admin/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 
   <!-- Core plugin JavaScript-->
-  <script src="<?php echo base_url('');?>admin/vendor/jquery-easing/jquery.easing.min.js"></script>
+  <script src="<?php echo base_url(''); ?>admin/vendor/jquery-easing/jquery.easing.min.js"></script>
 
   <!-- Custom scripts for all pages-->
-  <script src="<?php echo base_url('');?>admin/js/sb-admin-2.min.js"></script>
+  <script src="<?php echo base_url(''); ?>admin/js/sb-admin-2.min.js"></script>
 
 </body>
 

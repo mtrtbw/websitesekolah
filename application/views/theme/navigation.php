@@ -6,7 +6,7 @@
                                 <div class="header_left">
                                     <div class="logo">
                                         <a href="<?php echo base_url('');?>">
-                                            <img src="<?php echo base_url('');?>style/img/sekolah-muris-web.png" alt="">
+                                            <img src="<?php echo base_url('');?>style/img/SD N 1 Bondolharjo-1.png" alt="">
                                         </a>
                                     </div>
                                 </div>
@@ -15,7 +15,7 @@
                                         <nav>
                                             <ul id="navigation">
                                                 <li><a  href="<?php echo base_url('');?>">home</a></li>                                                
-                                                <li><a href="#">Profile <i class="ti-angle-down"></i></a>
+                                                <li><a href="#">Profil <i class="ti-angle-down"></i></a>
                                                     <ul class="submenu">
                                                         <li><a href="<?php echo site_url('about');?>">Tentang</a></li>
                                                         

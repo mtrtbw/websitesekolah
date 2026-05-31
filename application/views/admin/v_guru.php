@@ -37,7 +37,7 @@
           					<th>Nama</th>
           					<th>Tempat/Tgl Lahir</th>
           					<th>Jenis Kelamin</th>
-                    <th>Mata Pelajaran</th>
+                    <th>Mata Pelajaran / Peran</th>
                     <th style="text-align:right;">Aksi</th>
                 </tr>
                 </thead>
@@ -154,7 +154,7 @@
                                     </div>
 
                                     <div class="form-group">
-                                        <label for="inputUserName" class="col-sm-4 control-label">Mata Pelajaran</label>
+                                        <label for="inputUserName" class="col-sm-4 control-label">Mata Pelajaran / Peran</label>
                                         <div class="col-sm-7">
                                             <input type="text" name="xmapel" class="form-control" id="inputUserName" placeholder="Contoh: PPKN, Matematika" required>
                                         </div>
